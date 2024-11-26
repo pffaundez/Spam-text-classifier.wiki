@@ -14,5 +14,6 @@ Welcome to the Mini-Projects wiki! Here Akshay and Pablo will be documenting the
   - Every project, the owner of the repository will be switched.
 
 ## Weekly #02 (26/11/2024)
-- TBD
+- Change Vectorization 
+- Try SMOTE over vectors
 
