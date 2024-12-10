@@ -17,3 +17,8 @@ Welcome to the Mini-Projects wiki! Here Akshay and Pablo will be documenting the
 - Change Vectorization 
 - Try SMOTE over vectors
 
+## Weekly #03 (03/12/2024)
+---- Suspended due to holidays
+
+## Weekly #04 (13/12/2024)
+ To be developed at 17hrs
